@@ -1,0 +1,158 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../styles/global.css';
+import ArtifactGallery from '../components/ArtifactGallery.astro';
+import RoadmapBoard from '../components/RoadmapBoard.astro';
+---
+<BaseLayout title="Roadmap Board AgentSite" description="A static AgentSite with a local-first improvement board for autonomous agents.">
+  <main>
+    <section class="hero cockpit-shell" id="top">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Roadmap Board AgentSite home"><span class="brand-mark">R</span><span>Roadmap Board AgentSite</span></a>
+        <div class="nav-links"><a href="#context">Context</a><a href="#panels">Panels</a><a href="#proof">Proof</a><a href="#boundaries">Boundaries</a></div>
+      </nav>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Static AgentSite · product-cockpit recipe · no-payment mode</p>
+          <h1>A local-first roadmap board for agent-maintained sites</h1>
+          <p class="hero-lede">The page turns next-step planning into a static mini app: searchable, filterable, locally adjustable, and safe to host on GitHub Pages.</p>
+          <p class="workflow-lede">The page explains the user-facing workflow first, then gives reviewers the operating context, repo-local proof, and approval boundaries needed to evaluate the next step safely.</p>
+          <div class="hero-actions"><a class="button primary" href="#roadmap">Review roadmap</a><a class="button secondary" href="https://github.com/castiliad/agentsite-roadmap-board-generated-20260516005337">View source</a></div>
+        </div>
+
+        <aside class="cockpit-card hero-panel" aria-label="Roadmap Board AgentSite static cockpit summary">
+          <div class="panel-header"><span class="pulse-dot" aria-hidden="true"></span><strong>agentsite / status</strong></div>
+          <div class="status-stack"><div><span>Delivery</span><strong>Static GitHub Pages delivery</strong></div>
+<div><span>QA</span><strong>Roadmap data is repo-local JSON</strong></div>
+<div><span>Guardrails</span><strong>Browser-local status overrides use localStorage</strong></div>
+<div><span>Mode</span><strong>Payment disabled / no-payment mode</strong></div></div>
+          <p class="panel-note">Static-safe presentation only: no analytics, payments, backend, authentication, live telemetry, fake metrics, customer logos, or quoted endorsements.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section split-section" id="context">
+      <div>
+        <div class="section-kicker">Operating context</div>
+        <h2>What decision this page helps visitors make</h2>
+      </div>
+      <div>
+        <p>A static AgentSite with a local-first improvement board for autonomous agents.</p>
+        <p>Create a static GitHub Pages site that demonstrates a local-first roadmap board for agent-maintained next steps. It should support search, priority filters, status columns, and browser-local status changes without a backend.</p>
+      </div>
+    </section>
+
+    <section class="section evidence-strip" id="evidence-strip" aria-label="Copy evidence strip">
+      <div class="evidence-strip-heading">
+        <div class="section-kicker">Copy evidence strip</div>
+        <h2>Every strong line gets paired with a verifiable artifact.</h2>
+      </div>
+      <div class="evidence-strip-track">
+        <article class="evidence-strip-card">
+          <span class="evidence-strip-label">Claim 01</span>
+          <h3>Static GitHub Pages delivery</h3>
+          <p><strong>Evidence:</strong> Roadmap data contract — src/data/roadmap.json is validated by npm run check:roadmap before build and deploy.</p>
+        </article>
+
+        <article class="evidence-strip-card">
+          <span class="evidence-strip-label">Claim 02</span>
+          <h3>Roadmap data is repo-local JSON</h3>
+          <p><strong>Evidence:</strong> Local-only behavior — Roadmap status changes use browser localStorage and are explicitly non-authoritative.</p>
+        </article>
+
+        <article class="evidence-strip-card">
+          <span class="evidence-strip-label">Claim 03</span>
+          <h3>Browser-local status overrides use localStorage</h3>
+          <p><strong>Evidence:</strong> Visual QA — npm run test:visual exercises search, priority filtering, and local status movement when the board is present.</p>
+        </article>
+
+        <article class="evidence-strip-card">
+          <span class="evidence-strip-label">Claim 04</span>
+          <h3>Payment disabled / no-payment mode</h3>
+          <p><strong>Evidence:</strong> Roadmap data contract — src/data/roadmap.json is validated by npm run check:roadmap before build and deploy.</p>
+        </article>
+      </div>
+    </section>
+
+    <ArtifactGallery />
+
+    <RoadmapBoard />
+
+    <section class="section audience" id="audience">
+      <div class="section-kicker">Audience named in the brief</div>
+      <h2>Built for the people who need the workflow explained clearly.</h2>
+      <ul><li>AgentSite maintainers</li>
+<li>Autonomous website improvement agents</li>
+<li>Technical reviewers evaluating static app behavior</li></ul>
+    </section>
+
+    <section class="section cockpit-grid-section" id="panels">
+      <div class="section-heading">
+        <div class="section-kicker">Cockpit panels</div>
+        <h2>Status, workflow, proof, and constraints in one scan.</h2>
+      </div>
+      <div class="cockpit-grid">
+        <article class="cockpit-card">
+          <span class="card-label">01 · Local-first</span>
+          <h3>Browser-local behavior without a backend</h3>
+          <p>Roadmap filters and status overrides run in the browser with localStorage and never claim to update GitHub or shared state.</p>
+        </article>
+
+        <article class="cockpit-card">
+          <span class="card-label">02 · Agent upkeep</span>
+          <h3>Future agents update durable state by editing JSON</h3>
+          <p>Durable roadmap changes happen in src/data/roadmap.json, followed by roadmap, visual, build, and deploy checks.</p>
+        </article>
+
+        <article class="cockpit-card">
+          <span class="card-label">03 · Safety</span>
+          <h3>Static safety stays explicit</h3>
+          <p>No auth, analytics, payment links, issue sync, fake automation, or private work queues are included.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section artifact-section" id="proof">
+      <div class="section-heading">
+        <div class="section-kicker">Proof artifacts</div>
+        <h2>Evidence a future maintainer can verify.</h2>
+      </div>
+      <div class="artifact-grid">
+        <article>
+          <span class="artifact-path">Repo-verifiable artifact</span>
+          <h3>Roadmap data contract</h3>
+          <p>src/data/roadmap.json is validated by npm run check:roadmap before build and deploy.</p>
+        </article>
+
+        <article>
+          <span class="artifact-path">Repo-verifiable artifact</span>
+          <h3>Local-only behavior</h3>
+          <p>Roadmap status changes use browser localStorage and are explicitly non-authoritative.</p>
+        </article>
+
+        <article>
+          <span class="artifact-path">Repo-verifiable artifact</span>
+          <h3>Visual QA</h3>
+          <p>npm run test:visual exercises search, priority filtering, and local status movement when the board is present.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section boundary-section" id="boundaries">
+      <div class="section-kicker">Boundaries</div>
+      <h2>What is not claimed here.</h2>
+      <div class="boundary-list"><p><strong>Not claimed:</strong> fake customer quoted endorsements.</p>
+<p><strong>Not claimed:</strong> fake metrics.</p>
+<p><strong>Not claimed:</strong> unsupported guarantees.</p>
+<p><strong>Approval required:</strong> Adding analytics, cookies, tracking pixels, or third-party forms.</p>
+<p><strong>Approval required:</strong> Adding payment links or enabling payment mode.</p>
+<p><strong>Approval required:</strong> Connecting GitHub Issues, project management APIs, or shared task sync.</p></div>
+    </section>
+
+    <section class="section cta" id="cta">
+      <div><div class="section-kicker">Safe next step</div><h2>Review roadmap</h2><p>Use the cockpit panels, repository contracts, and QA commands before changing claims, scope, payments, analytics, or deployment settings.</p></div>
+      <a class="button primary" href="#roadmap">Review roadmap</a>
+    </section>
+  </main>
+</BaseLayout>

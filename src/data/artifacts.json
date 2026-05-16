@@ -1,0 +1,107 @@
+[
+  {
+    "title": "Site contract",
+    "type": "contract",
+    "status": "verified",
+    "tags": [
+      "contracts",
+      "guardrails",
+      "agents"
+    ],
+    "href": "https://github.com/castiliad/agentsite-roadmap-board-generated-20260516005337/blob/main/.agent/site.contract.yaml",
+    "summary": "Defines mission, required sections, allowed claims, approval boundaries, and live verification expectations."
+  },
+  {
+    "title": "Brand contract",
+    "type": "contract",
+    "status": "verified",
+    "tags": [
+      "brand",
+      "voice",
+      "guardrails"
+    ],
+    "href": "https://github.com/castiliad/agentsite-roadmap-board-generated-20260516005337/blob/main/.agent/brand.contract.yaml",
+    "summary": "Captures tone, visual posture, accessibility posture, and language future agents should avoid."
+  },
+  {
+    "title": "QA command suite",
+    "type": "qa",
+    "status": "verified",
+    "tags": [
+      "qa",
+      "build",
+      "verification"
+    ],
+    "href": "https://github.com/castiliad/agentsite-roadmap-board-generated-20260516005337/blob/main/package.json",
+    "summary": "Runs contract, claims, SEO, link, artifact, build, and visual checks before handoff."
+  },
+  {
+    "title": "Deploy verifier",
+    "type": "deploy",
+    "status": "verified",
+    "tags": [
+      "deploy",
+      "github-pages",
+      "verification"
+    ],
+    "href": "https://github.com/castiliad/agentsite-roadmap-board-generated-20260516005337/blob/main/scripts/verify-deploy.mjs",
+    "summary": "Checks the live GitHub Pages URL for stable expected text after deployment."
+  },
+  {
+    "title": "Initial build plan",
+    "type": "plan",
+    "status": "planned",
+    "tags": [
+      "plan",
+      "handoff",
+      "agents"
+    ],
+    "href": "https://github.com/castiliad/agentsite-roadmap-board-generated-20260516005337/blob/main/.hermes/plans/initial-site-build.md",
+    "summary": "Records the original brief, assumptions, non-goals, acceptance criteria, and verification commands."
+  },
+  {
+    "title": "Recipe registry",
+    "type": "recipe",
+    "status": "verified",
+    "tags": [
+      "recipes",
+      "patterns",
+      "agents"
+    ],
+    "href": "https://github.com/castiliad/agentsite-roadmap-board-generated-20260516005337/blob/main/.agent/recipes/README.md",
+    "summary": "Documents reusable archetypes and section recipes future agents can score before applying."
+  },
+  {
+    "title": "Roadmap data contract",
+    "type": "evidence",
+    "status": "static",
+    "tags": [
+      "proof",
+      "evidence"
+    ],
+    "href": "#proof",
+    "summary": "src/data/roadmap.json is validated by npm run check:roadmap before build and deploy."
+  },
+  {
+    "title": "Local-only behavior",
+    "type": "evidence",
+    "status": "static",
+    "tags": [
+      "proof",
+      "evidence"
+    ],
+    "href": "#proof",
+    "summary": "Roadmap status changes use browser localStorage and are explicitly non-authoritative."
+  },
+  {
+    "title": "Visual QA",
+    "type": "evidence",
+    "status": "static",
+    "tags": [
+      "proof",
+      "evidence"
+    ],
+    "href": "#proof",
+    "summary": "npm run test:visual exercises search, priority filtering, and local status movement when the board is present."
+  }
+]
